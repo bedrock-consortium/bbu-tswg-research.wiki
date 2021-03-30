@@ -5,10 +5,14 @@ Note your IPs for public and private
 Update your system
 
 `apt-get update`
+
 `apt-get -y upgrade`
+
 `apt-get -y dist-upgrade`
+
 `apt-get -y autoremove
 `
+
 
 Reboot if necessary
 
