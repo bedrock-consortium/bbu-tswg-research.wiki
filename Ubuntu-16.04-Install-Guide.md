@@ -22,7 +22,9 @@ Install dependencies
 
 Install Indy
 
-`wget -qO - https://repo.sovrin.org/deb/pubkey.gpg | sudo apt-key add -sudo bash -c 'echo "deb https://repo.sovrin.org/deb xenial stable" >> /etc/apt/sources.list'`
+`wget -qO - https://repo.sovrin.org/deb/pubkey.gpg | sudo apt-key add -`
+
+`sudo bash -c 'echo "deb https://repo.sovrin.org/deb xenial stable" >> /etc/apt/sources.list'`
 
 `sudo apt-get update`
 
