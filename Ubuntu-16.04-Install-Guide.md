@@ -18,14 +18,16 @@ Reboot if necessary
 
 Install dependencies
 
-**ADD HERE**
+`apt-get install -y git wget python3 python3-pip python-setuptools python3-nacl apt-transport-https ca-certificates supervisor`
+
+`sudo pip3 install setuptools`
 
 Install Indy
 
-`wget -qO - https://repo.sovrin.org/deb/pubkey.gpg | sudo apt-key add -`
+`sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys CE7709D068DB5E88 || apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys CE7709D068DB5E88`
+        
+`sudo echo "deb https://repo.sovrin.org/deb xenial master" >> /etc/apt/sources.list`
 
-`sudo bash -c 'echo "deb https://repo.sovrin.org/deb xenial stable" >> /etc/apt/sources.list'`
-
-`sudo apt-get update`
+`sudo apt-get update -y && apt-get install -y python3-pyzmq indy-plenum indy-node python3-indy-crypto libindy-crypto python3-orderedset python3-psutil python3-pympler vim`
 
 `sudo apt-get install indy-node` **<< Broken dependencies here - stopping point to investigate**
