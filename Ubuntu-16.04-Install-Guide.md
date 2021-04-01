@@ -18,7 +18,7 @@ Reboot if necessary
 
 Install dependencies
 
-`apt-get install -y git wget python3 python3-pip python-setuptools python3-nacl apt-transport-https ca-certificates supervisor`
+`sudo apt-get install -y git wget python3 python3-pip python-setuptools python3-nacl apt-transport-https ca-certificates supervisor`
 
 `sudo pip3 install setuptools`
 
