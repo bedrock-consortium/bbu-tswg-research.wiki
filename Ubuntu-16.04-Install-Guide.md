@@ -30,4 +30,4 @@ Install Indy
 
 `sudo apt-get update -y && apt-get install -y python3-pyzmq indy-plenum indy-node python3-indy-crypto libindy-crypto python3-orderedset python3-psutil python3-pympler vim`
 
-`sudo apt-get install indy-node` **<< Broken dependencies here - stopping point to investigate**
+`sudo apt-get install indy-node` 
