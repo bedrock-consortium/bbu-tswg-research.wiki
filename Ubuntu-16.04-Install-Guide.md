@@ -4,13 +4,13 @@ Note your IPs for public and private
 
 Update your system
 
-`apt-get update`
+`sudo apt-get update`
 
-`apt-get -y upgrade`
+`sudo apt-get -y upgrade`
 
-`apt-get -y dist-upgrade`
+`sudo apt-get -y dist-upgrade`
 
-`apt-get -y autoremove
+`sudo apt-get -y autoremove
 `
 
 
