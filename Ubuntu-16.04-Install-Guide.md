@@ -17,7 +17,7 @@ Update your sources and install dependencies
         ca-certificates 
         supervisor`
 
-Install python setuptools version compatible with Indy
+Install python setuptools version compatible with Indy (DO NOT PIP3 RUN AS SUDO)
 
 `pip3 install -U 
         pip==9.0.3 
