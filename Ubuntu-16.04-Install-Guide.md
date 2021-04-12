@@ -2,32 +2,45 @@
 
 Note your IPs for public and private
 
-Update your system
+# Install environment
 
-`sudo apt-get update`
+Update your sources and install dependencies
 
-`sudo apt-get -y upgrade`
+`sudo apt-get update -y && apt-get install -y 
+        git 
+        wget 
+        python3.5 
+        python3-pip 
+        python-setuptools 
+        python3-nacl 
+        apt-transport-https 
+        ca-certificates 
+        supervisor`
 
-`sudo apt-get -y dist-upgrade`
+Install python setuptools version compatible with Indy
 
-`sudo apt-get -y autoremove
-`
+`pip3 install -U 
+        pip==9.0.3 
+        setuptools`
+
+Pull in the keys for Indy/Sovrin
+
+`sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys CE7709D068DB5E88
+indy_stream='master'`
+`sudo echo "deb https://repo.sovrin.org/deb xenial $indy_stream" >> /etc/apt/sources.list`
 
 
-Reboot if necessary
+Install Indy and more dependencies
 
-Install dependencies
+`sudo apt-get update -y && apt-get install -y 
+        python3-pyzmq=18.1.0 
+        indy-plenum=1.12.1~dev989 
+        indy-node=1.12.1~dev1172 
+        python3-indy-crypto=0.4.5
+        libindy-crypto=0.4.5 
+        python3-orderedset=2.0 
+        python3-psutil=5.4.3
+        python3-pympler=0.5 
+        vim`
 
-`sudo apt-get install -y git wget python3 python3-pip python-setuptools python3-nacl apt-transport-https ca-certificates supervisor`
-
-`sudo pip3 install setuptools`
-
-Install Indy
-
-`sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys CE7709D068DB5E88 || apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys CE7709D068DB5E88`
-        
-`sudo echo "deb https://repo.sovrin.org/deb xenial master" >> /etc/apt/sources.list`
-
-`sudo apt-get update -y && apt-get install -y python3-pyzmq indy-plenum indy-node python3-indy-crypto libindy-crypto python3-orderedset python3-psutil python3-pympler vim`
-
-`sudo apt-get install indy-node` 
+Configure Indy
