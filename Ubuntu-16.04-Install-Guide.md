@@ -31,6 +31,7 @@ indy_stream='master'`
 `sudo add-apt-repository "deb https://repo.sovrin.org/sdk/deb xenial stable"`
 `sudo add-apt-repository "deb https://repo.sovrin.org/deb xenial stable"`
 
+`sudo apt-get update -y`
 
 
 Install Indy and more dependencies
