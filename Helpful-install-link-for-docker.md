@@ -10,4 +10,4 @@ https://stackoverflow.com/questions/61011373/indy-node-installation-fails-on-ubu
 
 Lynn's CLI installation guide:
 
-https://docs.google.com/document/d/1mJ3r3uH9jIWkA59X6bV7eWUlWmQ0NerSuPSFv4Lh7vQ/edit
+https://docs.google.com/document/d/1mJ3r3uH9jIWkA59X6bV7eWUlWmQ0NerSuPSFv4Lh7vQ
