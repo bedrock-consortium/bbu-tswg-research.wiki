@@ -27,7 +27,10 @@ Pull in the keys for Indy/Sovrin
 
 `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys CE7709D068DB5E88
 indy_stream='master'`
-`sudo echo "deb https://repo.sovrin.org/deb xenial $indy_stream" >> /etc/apt/sources.list`
+
+`sudo add-apt-repository "deb https://repo.sovrin.org/sdk/deb xenial stable"`
+`sudo add-apt-repository "deb https://repo.sovrin.org/deb xenial stable"`
+
 
 
 Install Indy and more dependencies
