@@ -38,15 +38,6 @@ indy_stream='master'`
 
 Install Indy and more dependencies
 
-`sudo apt-get install -y 
-        python3-pyzmq=18.1.0 
-        indy-plenum=1.12.1~dev989 
-        indy-node=1.12.1~dev1172 
-        python3-indy-crypto=0.4.5
-        libindy-crypto=0.4.5 
-        python3-orderedset=2.0 
-        python3-psutil=5.4.3
-        python3-pympler=0.5 
-        vim`
+`sudo apt-get install -y libindy-crypto=0.4.5 python3-indy-crypto=0.4.5 indy-plenum=1.12.4 indy-node indy-cli`
 
 Configure Indy
