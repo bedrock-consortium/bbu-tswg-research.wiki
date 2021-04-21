@@ -6,7 +6,7 @@ Note your IPs for public and private
 
 Update your sources and install dependencies
 
-`sudo apt-get update -y && apt-get install -y 
+`sudo apt-get update -y && sudo apt-get install -y 
         git 
         wget 
         python3.5 
