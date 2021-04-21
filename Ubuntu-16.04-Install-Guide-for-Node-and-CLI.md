@@ -36,13 +36,9 @@ set NETWORK_NAME = None to NETWORK_NAME = 'BBUDEV'
 
 **Grab the fake genesis file and load it**
 
-wget https://raw.githubusercontent.com/bedrock-consortium/bbu-tswg-research/main/dev_genesis_fake
-
-```indy-cli
+```wget https://raw.githubusercontent.com/bedrock-consortium/bbu-tswg-research/main/dev_genesis_fake
+indy-cli
 indy> pool create bbudev-pool gen_txn_file=dev_genesis_fake
 ```
 
 STOPPING Here - need to validate - NH
-STOP_HERE Still under construction 
-init_indy_keys --name
-
