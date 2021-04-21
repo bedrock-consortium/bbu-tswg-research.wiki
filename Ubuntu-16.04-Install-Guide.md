@@ -38,7 +38,7 @@ indy_stream='master'`
 
 Install Indy and more dependencies
 
-`sudo apt-get update -y && apt-get install -y 
+`sudo apt-get install -y 
         python3-pyzmq=18.1.0 
         indy-plenum=1.12.1~dev989 
         indy-node=1.12.1~dev1172 
