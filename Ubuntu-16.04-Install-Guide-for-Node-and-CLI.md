@@ -22,7 +22,7 @@ sudo apt-get update -y
 sudo apt-get install -y libindy-crypto=0.4.5 python3-indy-crypto=0.4.5 indy-plenum=1.12.4 indy-node indy-cli
 ```
 
-** Have indy-node start upon reboot **
+**Have indy-node start upon reboot**
 
 ```
 sudo systemctl start indy-node
