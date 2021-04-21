@@ -23,3 +23,19 @@ sudo apt-get install -y libindy-crypto=0.4.5 python3-indy-crypto=0.4.5 indy-plen
 ```
 
 **Configure Indy**
+
+**Set the network**
+
+edit /etc/indy/indy_config.py
+
+set NETWORK_NAME = None to NETWORK_NAME = 'BBUDEV'
+
+**Pick your host name and generate the seeds**
+
+`init_indy_keys --name YOUR_HOST_NAME`
+
+**Grab the fake genesis file and load it**
+
+STOP_HERE Still under construction 
+init_indy_keys --name
+
