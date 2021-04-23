@@ -1,0 +1,2 @@
+1. If we stand up a node and then have to move it in our cloud at some point, the IP would change.  But the genesis file would still list our old IP forever, right?  I'm wondering if this is an issue that Sovrin or Indicio has solved somehow
+2. What are the roles of Trustees and what their part in creating the initial Genesis file?
