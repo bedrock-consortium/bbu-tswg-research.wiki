@@ -1,5 +1,8 @@
 ## Here are some links to documentation that should help with our efforts to standup validator nodes and establish the Bedrock network.
 
+#### Bedrock documentation covering Node requirements
+  * https://bedrock-consortium.github.io/bbu-gf/gf_controlled/member_top/
+
 #### Indy Node documentation for creating a network and starting nodes
   * https://hyperledger-indy.readthedocs.io/projects/node/en/latest/start-nodes.html
 
