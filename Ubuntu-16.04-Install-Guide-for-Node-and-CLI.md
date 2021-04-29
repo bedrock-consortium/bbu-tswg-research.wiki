@@ -45,3 +45,5 @@ set NETWORK_NAME = None to NETWORK_NAME = 'bbu_testnet'
 `init_indy_node YOUR_HOST_NAME 0.0.0.0 9701 0.0.0.0 9702 [--seed 111111111111111111111111111YOUR_HOST_NAME]`
 
 STOPPING Here - need to validate - NH
+
+
