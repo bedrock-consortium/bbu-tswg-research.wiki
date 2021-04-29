@@ -38,11 +38,11 @@ sudo systemctl enable indy-node
 
 edit /etc/indy/indy_config.py
 
-set NETWORK_NAME = None to NETWORK_NAME = 'BBUDEV'
+set NETWORK_NAME = None to NETWORK_NAME = 'bbu_testnet'
 
-**Pick your host name and generate the seeds**
+**Pick your host name and generate the seeds - Replace YOUR_HOST_NAME with what you want to call your node**
 
-`init_indy_keys --name YOUR_HOST_NAME`
+`init_indy_node YOUR_HOST_NAME 0.0.0.0 9701 0.0.0.0 9702 [--seed 111111111111111111111111111YOUR_HOST_NAME]`
 
 **Grab the fake genesis file and load it**
 
