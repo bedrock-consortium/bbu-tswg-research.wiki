@@ -44,12 +44,4 @@ set NETWORK_NAME = None to NETWORK_NAME = 'bbu_testnet'
 
 `init_indy_node YOUR_HOST_NAME 0.0.0.0 9701 0.0.0.0 9702 [--seed 111111111111111111111111111YOUR_HOST_NAME]`
 
-**Grab the fake genesis file and load it**
-
-```
-wget https://raw.githubusercontent.com/bedrock-consortium/bbu-tswg-research/main/dev_genesis_fake
-indy-cli
-indy> pool create bbudev-pool gen_txn_file=dev_genesis_fake
-```
-
 STOPPING Here - need to validate - NH
