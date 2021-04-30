@@ -69,3 +69,8 @@ Grab the genesis creating tool
 **On the node create the genesis information**
 
 ``python genesis_from_files.py --pool bbutestnetpool --domain bbutestnet --trustees trustees.csv --stewards indy_nodes.csv``
+
+**Start the node**
+`` sudo start_indy_node <node_name> 0.0.0.0 9701 0.0.0.0 9702 &``
+
+The logs for the node on this network will be in /var/logs/indy/<network_name>. Look there for any errors.
