@@ -65,3 +65,4 @@ Copy these to the node and remember their names and locations on the node
 
 **On the node create the genesis information**
 
+``./genesis_from_files.py --pool bbutestnetpool --domain bbutestnet --trustees trustees.csv --stewards indy_nodes.csv``
