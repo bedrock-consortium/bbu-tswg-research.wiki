@@ -42,7 +42,7 @@ change NETWORK_NAME = None to NETWORK_NAME = 'bbutestnet'
 
 **Pick your host name and generate the seeds - Replace YOUR_HOST_NAME with what you want to call your node**
 
-''init_indy_node YOUR_HOST_NAME 0.0.0.0 9701 0.0.0.0 9702''
+`init_indy_node YOUR_HOST_NAME 0.0.0.0 9701 0.0.0.0 9702`
 
 The last three entries will be used for the spreadsheet for the Genesis.
 ```
