@@ -53,11 +53,11 @@ Proof of possession for BLS key is QwDeb2CkNSx6r8QC8vGQK3GRv7Yndn84TGNijX8YXHPia
 **On your CLI host - not your node - generate your DID as the Steward or Trustee**
 
 Pick a key to use for the wallet that is secure - change <wallet_key> for that secure key
-'''
+```
 indy-cli
 wallet create my_wallet key=<wallet key>
 did new
-'''
+```
 Save this information and record this information in the Genesis spreadsheet on the BBU Tech Group
 
 **Once we have the 4 nodes ready download each tab of the spreadsheet - one will be the nodes and one will be the trustees**
