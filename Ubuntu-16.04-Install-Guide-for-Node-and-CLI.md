@@ -38,12 +38,25 @@ sudo systemctl enable indy-node
 
 edit /etc/indy/indy_config.py
 
-set NETWORK_NAME = None to NETWORK_NAME = 'bbu_testnet'
+change NETWORK_NAME = None to NETWORK_NAME = 'bbutestnet'
 
 **Pick your host name and generate the seeds - Replace YOUR_HOST_NAME with what you want to call your node**
 
-`init_indy_node YOUR_HOST_NAME 0.0.0.0 9701 0.0.0.0 9702 [--seed 111111111111111111111111111YOUR_HOST_NAME]`
+`init_indy_node YOUR_HOST_NAME 0.0.0.0 9701 0.0.0.0 9702`
 
-STOPPING Here - need to validate - NH
+The last three entries will be used for the spreadsheet for the Genesis.
+```
+**Verification key is** DKVxG2fXXTU8yT5N7hGEbXB3dfdAnYv1JczDUHpmDxya
+**BLS Public key is **3WFpdbg7C5cnLYZwFZevJqhubkFALBfCBBok15GdrKMUhUjGsk3jV6QKj6MZgEubF7oqCafxNdkm7eswgA4sdKTRc82tLGzZBd6vNqU8dupzup6uYUf32KTHTPQbuUM8Yk4QFXjEf2Usu2TJcNkdgpyeUSX42u5LqdDDpNSWUK5deC5
+**Proof of possession for BLS key is** QwDeb2CkNSx6r8QC8vGQK3GRv7Yndn84TGNijX8YXHPiagXajyfTjoR87rXUu4G4QLk2cF8NNyqWiYMus1623dELWwx57rLCFqGh7N4ZRbGDRP4fnVcaKg1BcUxQ866Ven4gw8y4N56S5HzxXNBZtLYmhGHvDtk6PFkFwCvxYrNYjh
+```
+**On your CLI host - not your node - generate your DID as the Steward or Trustee**
+Pick a key to use for the wallet that is secure - change <wallet_key> for that secure key
+'''
+indy-cli
+wallet create my_wallet key=<wallet key>
+did new
+'''
+Save this information and record this information in the Genesis spreadsheet on the BBU Tech Group
 
 
