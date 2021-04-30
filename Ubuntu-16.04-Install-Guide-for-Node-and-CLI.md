@@ -61,8 +61,11 @@ Save this information and record this information in the Genesis spreadsheet on 
 
 **Once we have the 4 nodes ready download each tab of the spreadsheet - one will be the nodes and one will be the trustees**
 
-Copy these to the node and remember their names and locations on the node
+Copy these to the node and remember their names and locations on the node.
+
+Grab the genesis creating tool
+``wget https://raw.githubusercontent.com/sovrin-foundation/steward-tools/master/create_genesis/genesis_from_files.py``
 
 **On the node create the genesis information**
 
-``./genesis_from_files.py --pool bbutestnetpool --domain bbutestnet --trustees trustees.csv --stewards indy_nodes.csv``
+``python genesis_from_files.py --pool bbutestnetpool --domain bbutestnet --trustees trustees.csv --stewards indy_nodes.csv``
