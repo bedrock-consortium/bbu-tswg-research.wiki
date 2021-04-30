@@ -46,9 +46,9 @@ change NETWORK_NAME = None to NETWORK_NAME = 'bbutestnet'
 
 The last three entries will be used for the spreadsheet for the Genesis.
 ```
-**Verification key is** DKVxG2fXXTU8yT5N7hGEbXB3dfdAnYv1JczDUHpmDxya
-**BLS Public key is **3WFpdbg7C5cnLYZwFZevJqhubkFALBfCBBok15GdrKMUhUjGsk3jV6QKj6MZgEubF7oqCafxNdkm7eswgA4sdKTRc82tLGzZBd6vNqU8dupzup6uYUf32KTHTPQbuUM8Yk4QFXjEf2Usu2TJcNkdgpyeUSX42u5LqdDDpNSWUK5deC5
-**Proof of possession for BLS key is** QwDeb2CkNSx6r8QC8vGQK3GRv7Yndn84TGNijX8YXHPiagXajyfTjoR87rXUu4G4QLk2cF8NNyqWiYMus1623dELWwx57rLCFqGh7N4ZRbGDRP4fnVcaKg1BcUxQ866Ven4gw8y4N56S5HzxXNBZtLYmhGHvDtk6PFkFwCvxYrNYjh
+Verification key is DKVxG2fXXTU8yT5N7hGEbXB3dfdAnYv1JczDUHpmDxya
+BLS Public key is 3WFpdbg7C5cnLYZwFZevJqhubkFALBfCBBok15GdrKMUhUjGsk3jV6QKj6MZgEubF7oqCafxNdkm7eswgA4sdKTRc82tLGzZBd6vNqU8dupzup6uYUf32KTHTPQbuUM8Yk4QFXjEf2Usu2TJcNkdgpyeUSX42u5LqdDDpNSWUK5deC5
+Proof of possession for BLS key is QwDeb2CkNSx6r8QC8vGQK3GRv7Yndn84TGNijX8YXHPiagXajyfTjoR87rXUu4G4QLk2cF8NNyqWiYMus1623dELWwx57rLCFqGh7N4ZRbGDRP4fnVcaKg1BcUxQ866Ven4gw8y4N56S5HzxXNBZtLYmhGHvDtk6PFkFwCvxYrNYjh
 ```
 **On your CLI host - not your node - generate your DID as the Steward or Trustee**
 Pick a key to use for the wallet that is secure - change <wallet_key> for that secure key
@@ -59,4 +59,9 @@ did new
 '''
 Save this information and record this information in the Genesis spreadsheet on the BBU Tech Group
 
+**Once we have the 4 nodes ready download each tab of the spreadsheet - one will be the nodes and one will be the trustees**
+
+Copy these to the node and remember their names and locations on the node
+
+**On the node create the genesis information**
 
