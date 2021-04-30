@@ -65,6 +65,7 @@ Save this information and record this information in the Genesis spreadsheet on 
 Copy these to the node and remember their names and locations on the node.
 
 Grab the genesis creating tool
+
 ``wget https://raw.githubusercontent.com/sovrin-foundation/steward-tools/master/create_genesis/genesis_from_files.py``
 
 **On the node create the genesis information**
