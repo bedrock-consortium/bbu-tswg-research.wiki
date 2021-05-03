@@ -1,20 +1,20 @@
 
 **Download Sovrin's repo key and install it**
-
-`wget https://repo.sovrin.org/sdk/deb/pubkey.gpg && sudo apt-key add pubkey.gpg`
-
+```
+wget https://repo.sovrin.org/sdk/deb/pubkey.gpg && sudo apt-key add pubkey.gpg
+```
 **Add the repos for the indy software**
-
-`sudo add-apt-repository "deb https://repo.sovrin.org/sdk/deb xenial stable" && sudo add-apt-repository "deb https://repo.sovrin.org/deb xenial stable"`
-
+```
+sudo add-apt-repository "deb https://repo.sovrin.org/sdk/deb xenial stable" && sudo add-apt-repository "deb https://repo.sovrin.org/deb xenial stable"
+```
 **Update all of the local repos so you can install the software**
-
-`sudo apt-get update -y`
-
+```
+sudo apt-get update -y
+```
 **Install the software and the dependencies (it will pull them all down for you)**
-
-`sudo apt-get install -y libindy-crypto=0.4.5 python3-indy-crypto=0.4.5 indy-plenum=1.12.4 indy-node indy-cli`
-
+```
+sudo apt-get install -y libindy-crypto=0.4.5 python3-indy-crypto=0.4.5 indy-plenum=1.12.4 indy-node indy-cli
+```
 **If you just want to copy and paste the above into the terminal and run it - copy below**
 
 ```
@@ -41,9 +41,9 @@ edit /etc/indy/indy_config.py
 change NETWORK_NAME = None to NETWORK_NAME = 'bbutestnet'
 
 **Pick your host name and generate the seeds - Replace YOUR_HOST_NAME with what you want to call your node**
-
-`init_indy_node YOUR_HOST_NAME 0.0.0.0 9701 0.0.0.0 9702`
-
+```
+init_indy_node YOUR_HOST_NAME 0.0.0.0 9701 0.0.0.0 9702
+```
 The last three entries will be used for the spreadsheet for the Genesis.
 ```
 Verification key is DKVxG2fXXTU8yT5N7hGEbXB3dfdAnYv1JczDUHpmDxya
@@ -65,15 +65,15 @@ Save this information and record this information in the Genesis spreadsheet on 
 Copy these to the node and remember their names and locations on the node.
 
 Grab the genesis creating tool
-
-``wget https://raw.githubusercontent.com/sovrin-foundation/steward-tools/master/create_genesis/genesis_from_files.py``
-
+```
+wget https://raw.githubusercontent.com/sovrin-foundation/steward-tools/master/create_genesis/genesis_from_files.py
+```
 **On the node create the genesis information**
-
-``python genesis_from_files.py --pool bbutestnetpool --domain bbutestnet --trustees trustees.csv --stewards indy_nodes.csv``
+```
+python genesis_from_files.py --pool bbutestnetpool --domain bbutestnet --trustees trustees.csv --stewards indy_nodes.csv
 
 **Start the node**
-
-`` sudo start_indy_node <node_name> 0.0.0.0 9701 0.0.0.0 9702 &``
-
+```
+sudo start_indy_node <node_name> 0.0.0.0 9701 0.0.0.0 9702 &
+```
 The logs for the node on this network will be in /var/logs/indy/<network_name>. Look there for any errors.
