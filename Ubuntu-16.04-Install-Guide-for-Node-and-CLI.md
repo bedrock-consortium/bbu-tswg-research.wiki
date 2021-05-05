@@ -1,3 +1,4 @@
+## CLI Node used for key generation
 
 **Download Sovrin's repo key and install it**
 ```
@@ -12,6 +13,26 @@ sudo add-apt-repository "deb https://repo.sovrin.org/sdk/deb xenial stable" && s
 sudo apt-get update -y
 ```
 **Install the software and the dependencies (it will pull them all down for you)**
+```
+sudo apt-get install -y indy-cli
+```
+
+## Indy Node install
+
+**Download Sovrin's repo key and install it**
+```
+wget https://repo.sovrin.org/sdk/deb/pubkey.gpg && sudo apt-key add pubkey.gpg
+```
+**Add the repos for the indy software**
+```
+sudo add-apt-repository "deb https://repo.sovrin.org/sdk/deb xenial stable" && sudo add-apt-repository "deb https://repo.sovrin.org/deb xenial stable"
+```
+**Update all of the local repos so you can install the software**
+```
+sudo apt-get update -y
+```
+**Install the software and the dependencies (it will pull them all down for you)**
+
 ```
 sudo apt-get install -y libindy-crypto=0.4.5 python3-indy-crypto=0.4.5 indy-plenum=1.12.4 indy-node indy-cli
 ```
@@ -32,9 +53,9 @@ sudo systemctl status indy-node
 sudo systemctl enable indy-node
 ```
 
-**Configure Indy**
+## Configure Indy
 
-**Set the network**
+**Set the network on the Indy Node**
 
 edit /etc/indy/indy_config.py
 
