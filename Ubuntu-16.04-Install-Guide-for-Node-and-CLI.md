@@ -34,7 +34,7 @@ sudo apt-get update -y
 **Install the software and the dependencies (it will pull them all down for you)**
 
 ```
-sudo apt-get install -y libindy-crypto=0.4.5 python3-indy-crypto=0.4.5 indy-plenum=1.12.4 indy-node indy-cli
+sudo apt-get install -y libindy-crypto=0.4.5 python3-indy-crypto=0.4.5 indy-plenum=1.12.4 indy-node
 ```
 **If you just want to copy and paste the above into the terminal and run it - copy below**
 
@@ -42,7 +42,7 @@ sudo apt-get install -y libindy-crypto=0.4.5 python3-indy-crypto=0.4.5 indy-plen
 wget https://repo.sovrin.org/sdk/deb/pubkey.gpg && sudo apt-key add pubkey.gpg
 sudo add-apt-repository "deb https://repo.sovrin.org/sdk/deb xenial stable" && sudo add-apt-repository "deb https://repo.sovrin.org/deb xenial stable"
 sudo apt-get update -y
-sudo apt-get install -y libindy-crypto=0.4.5 python3-indy-crypto=0.4.5 indy-plenum=1.12.4 indy-node indy-cli
+sudo apt-get install -y libindy-crypto=0.4.5 python3-indy-crypto=0.4.5 indy-plenum=1.12.4 indy-node
 ```
 
 **Have indy-node start upon reboot**
