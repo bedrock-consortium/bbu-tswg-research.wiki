@@ -91,10 +91,6 @@ copy those files to the /var/lib/indy/bbutestnet directory as the following
 cp bbutestnet_genesis /var/lib/indy/bbutestnet/domain_transactions_genesis
 cp bbutestnetpool_genesis /var/lib/indy/bbutestnet/pool_transactions_genesis
 ```
-**Start the node**
-```
-start_indy_node <node_name> 0.0.0.0 9701 0.0.0.0 9702 &
-```
 
 **STILL VALIDATING - MAYBE MISSING STEPS - NH**
 
@@ -108,3 +104,11 @@ sudo systemctl start indy-node
 sudo systemctl status indy-node
 sudo systemctl enable indy-node
 ```
+
+If for some reason the node does not start via the scripts:
+
+**Start the node**
+```
+start_indy_node <node_name> 0.0.0.0 9701 0.0.0.0 9702 &
+```
+
