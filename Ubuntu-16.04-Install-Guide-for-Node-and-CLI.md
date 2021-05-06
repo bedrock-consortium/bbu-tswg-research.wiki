@@ -84,7 +84,7 @@ wget https://raw.githubusercontent.com/sovrin-foundation/steward-tools/master/cr
 ```
 **On the node create the genesis information**
 ```
-python genesis_from_files.py --pool bbutestnetpool --domain bbutestnet --trustees trustees.csv --stewards indy_nodes.csv
+python3 genesis_from_files.py --pool bbutestnetpool --domain bbutestnet --trustees trustees.csv --stewards indy_nodes.csv
 ```
 copy those files to the /var/lib/indy/bbutestnet directory as the following
 ```
