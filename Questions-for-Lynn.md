@@ -16,16 +16,3 @@ If you think it's valuable enough, I would like to spend some time in the Wednes
 
 
 
-nats crap:
-
-Node-stack name is usaabbudev01
-Client-stack name is usaabbudev01C
-Generating keys for random seed b'eC320C8AE4307Cf0dB9fFe6CC1dCe5B3'
-Init local keys for client-stack
-Public key is BMEKiNLr269HkZTu42EhZSigB23vuTaUL7MsMZGMd3tX
-Verification key is HjjsLjNykfjwrT7FJot2jDCCNuQ3s4TVagAaU5GrE2uG
-Init local keys for node-stack
-Public key is BMEKiNLr269HkZTu42EhZSigB23vuTaUL7MsMZGMd3tX
-Verification key is HjjsLjNykfjwrT7FJot2jDCCNuQ3s4TVagAaU5GrE2uG
-BLS Public key is 2KHfHgVce3r8p3vequA3vwkSwZdAMt2ub2jEAYJLJsFvpPAAp69ZqjTgo3bNUUzKrC2HidxKexFCbRcJJ8fYxmMQxFNfTKjs8jUd9ynQsxcoWNcZ18zmziRwmc6zPHswjB4BTiSLcECn1P5kU8nkqqpxwgBGmz1MQo7rpSqkksvtoJc
-Proof of possession for BLS key is Qs3kRWV7fqKMyZNMUioGX2WuTmW5dZ1s9TmYdnhJWu82PDq3bHdiBb9hdW7ezqZ8RBTCz4W8JjuXuwzC8wWXyyTsXXecpJr3wQzY6sdrB6EtjonNwUQFH2EgrbBPmGu88ep4knVnQqU3ZRyitrm4sVuPie7LgtcNfjSWiem5AbS8Qf
