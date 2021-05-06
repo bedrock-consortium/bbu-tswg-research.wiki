@@ -45,14 +45,6 @@ sudo apt-get update -y
 sudo apt-get install -y libindy-crypto=0.4.5 python3-indy-crypto=0.4.5 indy-plenum=1.12.4 indy-node
 ```
 
-**Have indy-node start upon reboot**
-
-```
-sudo systemctl start indy-node
-sudo systemctl status indy-node
-sudo systemctl enable indy-node
-```
-
 ## Configure Indy
 
 **Set the network on the Indy Node**
@@ -94,8 +86,22 @@ wget https://raw.githubusercontent.com/sovrin-foundation/steward-tools/master/cr
 ```
 python genesis_from_files.py --pool bbutestnetpool --domain bbutestnet --trustees trustees.csv --stewards indy_nodes.csv
 ```
+copy those files to the /var/lib/indy/bbutestnet directory as the following
+```
+cp bbutestnet_genesis /var/lib/indy/bbutestnet/domain_transactions_genesis
+cp bbutestnetpool_genesis /var/lib/indy/bbutestnet/pool_transactions_genesis
+```
 **Start the node**
 ```
-sudo start_indy_node <node_name> 0.0.0.0 9701 0.0.0.0 9702 &
+start_indy_node <node_name> 0.0.0.0 9701 0.0.0.0 9702 &
 ```
 The logs for the node on this network will be in /var/logs/indy/<network_name>. Look there for any errors.
+
+
+**Have indy-node start upon reboot**
+
+```
+sudo systemctl start indy-node
+sudo systemctl status indy-node
+sudo systemctl enable indy-node
+```
