@@ -95,6 +95,9 @@ cp bbutestnetpool_genesis /var/lib/indy/bbutestnet/pool_transactions_genesis
 ```
 start_indy_node <node_name> 0.0.0.0 9701 0.0.0.0 9702 &
 ```
+
+**STILL VALIDATING - MAYBE MISSING STEPS - NH**
+
 The logs for the node on this network will be in /var/logs/indy/<network_name>. Look there for any errors.
 
 
