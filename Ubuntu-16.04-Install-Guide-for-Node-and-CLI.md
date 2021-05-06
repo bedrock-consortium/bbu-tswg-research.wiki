@@ -55,7 +55,7 @@ change NETWORK_NAME = None to NETWORK_NAME = 'bbutestnet'
 
 **Pick your host name and generate the seeds - Replace YOUR_HOST_NAME with what you want to call your node**
 ```
-init_indy_node YOUR_HOST_NAME YOUR_PUBLIC_IP 9701 YOUR_OTHER_PUBLIC_IP 9702
+init_indy_node YOUR_HOST_NAME YOUR_NODE_IP 9701 YOUR_OTHER_NODE_IP 9702
 ```
 The last three entries will be used for the spreadsheet for the Genesis.
 ```
@@ -109,6 +109,6 @@ If for some reason the node does not start via the scripts:
 
 **Start the node**
 ```
-start_indy_node <node_name> <public_ip> 9701 <public_ip_2> 9702 &
+start_indy_node <node_name> <node_ip> 9701 <node_ip_2> 9702 &
 ```
 
