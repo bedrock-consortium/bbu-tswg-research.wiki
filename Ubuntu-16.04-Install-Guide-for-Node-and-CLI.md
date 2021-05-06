@@ -109,6 +109,6 @@ If for some reason the node does not start via the scripts:
 
 **Start the node**
 ```
-start_indy_node <node_name> 0.0.0.0 9701 0.0.0.0 9702 &
+start_indy_node <node_name> <public_ip> 9701 <public_ip_2> 9702 &
 ```
 
