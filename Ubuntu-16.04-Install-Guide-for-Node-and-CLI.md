@@ -69,7 +69,7 @@ Pick a key to use for the wallet that is secure - change <wallet_key> for that s
 ```
 indy-cli
 wallet create my_wallet key=<wallet key>
-wallet open key=<wallet key>
+wallet open my_wallet key=<wallet key>
 did new
 ```
 Save this information and record this information in the Genesis spreadsheet on the BBU Tech Group
