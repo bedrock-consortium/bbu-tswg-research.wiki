@@ -103,6 +103,7 @@ The logs for the node on this network will be in /var/logs/indy/<network_name>. 
 sudo systemctl start indy-node
 sudo systemctl status indy-node
 sudo systemctl enable indy-node
+sudo validator-info
 ```
 
 If for some reason the node does not start via the scripts:
