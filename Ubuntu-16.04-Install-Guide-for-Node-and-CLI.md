@@ -86,7 +86,7 @@ wget https://raw.githubusercontent.com/sovrin-foundation/steward-tools/master/cr
 ```
 python3 genesis_from_files.py --pool bbutestnetpool --domain bbutestnet --trustees trustees.csv --stewards indy_nodes.csv
 ```
-copy those files to the /var/lib/indy/bbutestnet directory as the following
+copy those files to the /var/lib/indy/bbutestnet directory as the following as the indy user
 ```
 cp bbutestnet_genesis /var/lib/indy/bbutestnet/domain_transactions_genesis
 cp bbutestnetpool_genesis /var/lib/indy/bbutestnet/pool_transactions_genesis
