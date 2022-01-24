@@ -14,6 +14,3 @@ A few ways to work around this issue:
 
 If you think it's valuable enough, I would like to spend some time in the Wednesday meeting this week going over some of the issues we have been discussing.  For example, it would be great to come to a consensus on which "build" the BBU will be using so that I can begin helping some of those that have requested my assistance individually.   I would also like to chat about "containerization" requirements.  Some of the documents strongly imply the importance of that, but I think your committee can override that in the short term if you would like to. I am also happy to review the steps in my network creation document and answer any questions that arise from that. (Like the TRUSTEE one from above).  
 
-ledger node target=9xBE6XVL9iq7rH4sdpJu4t6o8yDDqNgU1fDR3XGUR6qm node_ip=167.24.233.22 node_port=9701 client_ip=167.24.233.22 client_port=9702 alias=usaabbudev02 services=VALIDATOR
-ledger node target=4zLXjTSy75jzdtpVZNq3SRH6qc3yStv4DEnfKZjx5nk9 node_ip=167.24.233.23 node_port=9701 client_ip=167.24.233.23 client_port=9702 alias=usaabbudev03 services=VALIDATOR
-
