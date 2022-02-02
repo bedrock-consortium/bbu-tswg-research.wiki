@@ -8,25 +8,25 @@ ACA install on Ubuntu 18.04 and 20.04:
 ``sudo apt install indy-cli``
 
 Add some utilites you will need later:
-sudo apt install git python3-setuptools
-pip install python3_indy
+`sudo apt install git python3-setuptools`
+`pip install python3_indy`
 
 Setup indy-cli - 
 
-wget https://raw.githubusercontent.com/bedrock-consortium/bbu-tswg-research/main/genesis
+`wget https://raw.githubusercontent.com/bedrock-consortium/bbu-tswg-research/main/genesis`
 pwd - note your directory, for this we will assume it is /home/indy
 
-indy-cli
-pool create bbupool gen_txn_file=genesis
-wallet create my_wallet key=my_key (change those to what you want)
-exit
+`indy-cli`
+`pool create bbupool gen_txn_file=genesis`
+`wallet create my_wallet key=my_key (change those to what you want)`
+`exit`
 
 Get the ACA-py source
 
-git clone https://github.com/hyperledger/aries-cloudagent-python
-cd aries-cloudagent-python
-sudo python3 setup.py build
-sudo python3 setup.py install
+`git clone https://github.com/hyperledger/aries-cloudagent-python`
+`cd aries-cloudagent-python`
+`sudo python3 setup.py build`
+`sudo python3 setup.py install`
 
 Client example (holds wallets and creds)
 
