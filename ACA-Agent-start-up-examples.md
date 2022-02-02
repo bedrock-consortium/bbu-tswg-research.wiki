@@ -1,11 +1,11 @@
 ACA install on Ubuntu 18.04 and 20.04:
 
-Install the Indy-sdk first
+**Install the Indy-sdk first**
 
-`wget https://repo.sovrin.org/sdk/deb/pubkey.gpg && sudo apt-key add pubkey.gpg`
-`sudo add-apt-repository "deb https://repo.sovrin.org/sdk/deb bionic stable" && sudo add-apt-repository "deb https://repo.sovrin.org/deb bionic stable"`
-`sudo apt update`
-`sudo apt install indy-cli`
+``wget https://repo.sovrin.org/sdk/deb/pubkey.gpg && sudo apt-key add pubkey.gpg``
+``sudo add-apt-repository "deb https://repo.sovrin.org/sdk/deb bionic stable" && sudo add-apt-repository "deb https://repo.sovrin.org/deb bionic stable"``
+``sudo apt update``
+``sudo apt install indy-cli``
 
 Add some utilites you will need later:
 sudo apt install git python3-setuptools
