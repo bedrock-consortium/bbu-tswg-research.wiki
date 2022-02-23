@@ -34,7 +34,7 @@ The new Steward should be able to access their node via SSH or other means so th
 
 From another node on the network make sure that the new node is reachable:
 
-* On new node: `nc -l <node_ip_local_address> <node_port>`. node\_ip\_local\_address should match the value used in init\_init\_node parameters.
+* On new node: `nc -l <node_ip_local_address> <node_port>`. node\_ip\_local\_address should match the value used in init\_indy\_node parameters.
 * On existing node: `nc -vz <node_public_ip_address> <node_port>`
 * Should return `Connection to <node_ip_address> <node_port> port [tcp/*] succeeded!` on success.
 
@@ -65,7 +65,7 @@ ledger nym did=<new_steward_did> verkey=~<new_steward_verkey> role=STEWARD
 #### Check reachability from Trustee node
 
 1. From another node on the network make sure that the new node is still reachable:
-	* On new node: `nc -l <node_ip_local_address> <node_port>`. node_ip_local_address should match the value used in init_init_node parameters.
+	* On new node: `nc -l <node_ip_local_address> <node_port>`. node_ip_local_address should match the value used in init_indy_node parameters.
 	* On existing node: `nc -vz <node_public_ip_address> <node_port>`
 	* Should return `Connection to <node_ip_address> <node_port> port [tcp/*] succeeded!` on success.
 2. The above step should be used to check both node ip and port and also client ip and port.  The client ip and port should be public and addressable from any machine on the internet.
@@ -121,6 +121,18 @@ sudo validator-info -v | grep consensus
 
 ```
 sudo systemctl start indy-node
+```
+
+Verify the start:
+
+```
+sudo systemctl status indy-node.service
+```
+
+Enable the service so that it will auto-restart when your node reboots:
+
+```
+sudo systemctl enable indy-node.service
 ```
 
 Start 15 minute timer.  Periodically throught the next 15 minutes the Trustee and new Steward should check to make sure all nodes are still reachable and that the network still has consensus by running:
