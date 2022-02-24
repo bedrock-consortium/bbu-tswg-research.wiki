@@ -82,7 +82,7 @@ From the new node machine:
 	```
 
 4. `ip a`
-	* note IP address(es).  Should include the local ip address(es) used when `init_indy_nodee` was run.
+	* note IP address(es).  Should include the local ip address(es) used when `init_indy_node` was run.
 	* the goal here is to verify that the ip addresses used in subsequent steps actually match the ip address for this machine.
 4. `cat /etc/indy/indy.env`
 	* verify addresses are those local addresses used in the `init_indy_node` command and returned from `ip a` above.
