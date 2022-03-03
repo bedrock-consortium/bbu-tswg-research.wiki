@@ -114,8 +114,11 @@ sudo validator-info -v | grep consensus
 2. Check that the new steward is using steward did
 	* `did list` will show current DID
 3. Walk new steward through building the ledger node command on their indy-cli.
+	* The command is: `ledger node target=<node_identifier> node_ip=<validator_node_ip_address> node_port=<node_port> client_ip=<validator_client_ip_address> client_port=<client_port> alias=<validator_alias> services=VALIDATOR blskey=<validator_bls_key> blskey_pop=<validator_bls_key_pop>`
+		* from Steward Validator Preparation Guide v3: ****Many providers, such as AWS, use local, non-routable IP addresses on their nodes and then use NAT to translate these to public, routable IP addresses. If you are on such a system, use the routable public addresses for the ledger node command****
 	* Check all values, front and end characters for key values
 	* Double check alias value matches the NODE_NAME value from `/etc/indy/indy.env` on their node machine
+	* **target** value should be the node Verification key that was returned from the previous `init_indy_node` call
 
 #### New steward starts their node
 
