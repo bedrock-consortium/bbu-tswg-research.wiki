@@ -43,7 +43,9 @@ From new node machine, make sure all other nodes on network are reachable.  This
 * On new node: `nc -vz <node_public_ip_address> <node_port>`
 * Should return `Connection to <node_public ip_address> <node_port> port [tcp/*] succeeded!` on success.
 
-	
+#### Check timezone on new node
+
+The clock on the new node should be UTC.  If not, run: `sudo timedatectl set-timezone UTC` 
 
 #### Check reachable, consensus
 
